@@ -1,0 +1,328 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Coaching for Coaches · Jeff Batton</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Learn to coach the what-not-to-do way: a 16-week training with Jeff Batton for people called to coach. Ten to twelve seats, $250 a week.">
+<link rel="canonical" href="https://jeffbatton.com/course">
+<meta property="og:title" content="Coaching for Coaches · Jeff Batton">
+<meta property="og:description" content="A 16-week training with Jeff Batton. Learn to coach the what-not-to-do way.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://jeffbatton.com/course">
+<meta property="og:image" content="https://jeffbatton.com/assets/photos/hero-warm.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/monogram.svg" type="image/svg+xml">
+<link rel="stylesheet" href="colors_and_type.css">
+<style>
+  *{box-sizing:border-box}
+  html,body{margin:0;background:var(--bg-paper);scroll-behavior:smooth}
+  a{color:var(--accent);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{width:min(880px,calc(100% - 48px));margin-inline:auto}
+  .center{text-align:center}
+  .narrow{max-width:680px;margin-inline:auto}
+
+  .button{
+    display:inline-flex;align-items:center;justify-content:center;
+    min-height:48px;padding:13px 26px;
+    background:var(--gold-soft);color:var(--charcoal-950)!important;
+    border:1px solid var(--gold-soft);
+    font-family:var(--font-body);font-size:13px;letter-spacing:.03em;
+    text-decoration:none;transition:background .16s;
+  }
+  .button:hover{background:var(--cream-50);text-decoration:none}
+
+  /* ---------- HERO ---------- */
+  .course-hero{background:var(--bg-blood);text-align:center;padding:96px 24px 84px}
+  .course-hero h1{font-size:clamp(44px,7vw,72px);margin:20px 0 16px}
+  .course-hero .sub{font-family:var(--font-display);font-style:italic;font-size:clamp(20px,3vw,26px);color:var(--gold-soft)}
+  .course-hero .rule{width:72px;height:1px;background:var(--line-gold);margin:34px auto}
+  .course-hero .tagline{font-family:var(--font-display);font-style:italic;font-size:clamp(22px,3.4vw,30px);color:var(--fg-on-dark-1);margin:0 0 30px}
+  .course-hero .lede{max-width:620px;margin:0 auto 38px;font-size:18px}
+  .course-hero .signature{font-family:var(--font-display);font-size:21px;color:var(--gold-soft);margin-top:42px}
+
+  /* ---------- SECTIONS ---------- */
+  .course-section{padding:76px 0 12px}
+  .course-section.alt{background:var(--bg-paper-sunk)}
+  .course-section .eyebrow,.course-apply .eyebrow,.course-price .eyebrow{text-align:center}
+  .course-section h2{text-align:center;margin:12px 0 14px}
+  .section-rule{width:56px;height:1px;background:var(--line-gold);margin:0 auto 36px}
+  .course-section p{margin:0 0 18px}
+
+  .course-thesis{
+    font-family:var(--font-display);font-style:italic;
+    font-size:clamp(24px,3.6vw,32px);line-height:1.4;color:var(--fg-1);
+    text-align:center;max-width:700px;margin:36px auto 30px;
+  }
+  .course-thesis .attr{
+    display:block;font-family:var(--font-body);font-style:normal;
+    font-size:12px;letter-spacing:.18em;text-transform:uppercase;
+    color:var(--accent);margin-top:16px;
+  }
+
+  /* ---------- CARDS ---------- */
+  .course-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;margin:10px 0 26px}
+  .course-card{background:var(--bg-paper-sunk);border:1px solid var(--line-hair);border-top:3px solid var(--accent);padding:28px 26px}
+  .course-card h3{font-size:24px;margin:0 0 10px}
+  .course-card p{margin:0}
+
+  /* ---------- WHO ---------- */
+  .course-list{list-style:none;max-width:680px;margin:0 auto 24px;padding:0}
+  .course-list li{padding:14px 4px 14px 34px;position:relative;border-bottom:1px solid var(--line-hair)}
+  .course-list li:last-child{border-bottom:none}
+  .course-list li::before{content:"";position:absolute;left:6px;top:23px;width:9px;height:9px;background:var(--accent);transform:rotate(45deg)}
+
+  /* ---------- STAGES ---------- */
+  .course-stages{max-width:720px;margin:0 auto}
+  .course-stage{display:flex;gap:22px;padding:24px 0;border-bottom:1px solid var(--line-hair)}
+  .course-stage:last-child{border-bottom:none}
+  .course-stage .when{flex:0 0 138px;font-family:var(--font-display);font-style:italic;font-size:19px;color:var(--accent);padding-top:5px}
+  .course-stage h3{font-size:24px;margin:0 0 6px}
+  .course-stage p{margin:0}
+
+  .course-callout{background:var(--bg-blood);border-radius:var(--radius-sm);padding:40px 42px;margin:44px auto;max-width:760px}
+  .course-callout h3{font-size:28px;color:var(--gold-soft);margin:0 0 12px}
+  .course-callout p{margin:0 0 14px}
+  .course-callout p:last-child{margin-bottom:0}
+
+  /* ---------- LEARN ---------- */
+  .course-learn{max-width:720px;margin:0 auto}
+  .course-learn-item{padding:20px 0;border-bottom:1px solid var(--line-hair)}
+  .course-learn-item:last-child{border-bottom:none}
+  .course-learn-item h3{font-size:24px;margin:0 0 6px}
+  .course-learn-item p{margin:0}
+  .course-learn-item .q{font-family:var(--font-display);font-style:italic;font-size:19px}
+
+  /* ---------- FAQ ---------- */
+  .course-faq{max-width:700px;margin:0 auto 64px;background:var(--bg-paper-sunk);border:1px solid var(--line-hair);border-left:4px solid var(--accent);padding:34px 38px}
+  .course-faq h3{font-size:26px;margin:0 0 12px}
+  .course-faq p{margin:0}
+
+  /* ---------- INVESTMENT ---------- */
+  .course-price{background:var(--bg-blood);text-align:center;padding:68px 24px;margin-top:68px}
+  .course-price h2{margin:12px 0 14px}
+  .course-price .section-rule{margin-bottom:28px}
+  .course-price .price{font-family:var(--font-display);font-size:clamp(38px,6vw,54px);line-height:1.1;color:var(--gold)}
+  .course-price .price small{display:block;font-family:var(--font-body);font-size:15px;color:var(--fg-on-dark-2);letter-spacing:.04em;margin-top:10px}
+  .course-price p{max-width:640px;margin:26px auto 0}
+  .course-price .q{font-family:var(--font-display);font-style:italic;font-size:23px;color:var(--fg-on-dark-1);margin-top:30px}
+
+  /* ---------- APPLY ---------- */
+  .course-apply{padding:76px 0 84px;text-align:center}
+  .course-apply h2{margin:12px 0 14px}
+  .course-apply p{max-width:620px;margin:0 auto 18px}
+
+  @media (max-width:640px){
+    .course-hero{padding:64px 20px 56px}
+    .course-stage{flex-direction:column;gap:6px}
+    .course-stage .when{flex:none}
+    .course-callout{padding:30px 26px}
+    .course-faq{padding:26px 24px}
+  }
+</style>
+<link rel="stylesheet" href="site-updates.css">
+<link rel="stylesheet" href="/support.css">
+</head>
+<body data-screen-label="Course Page">
+<a class="skip-link" href="#main">Skip to course details</a>
+
+<header class="shared-header"><a class="shared-brand" href="/">Jeff Batton, <span class="brand-role">the Life Coach of what not to do</span><span>LIFE COACHING · SPEAKING</span></a><nav aria-label="Main navigation"><a href="/#work">The work</a><a href="/#about">About</a><a href="/#speaking">Speaking</a><a href="/blog/">Journal</a><a href="/syllabus">Syllabus</a><a href="/course">For coaches</a></nav><a class="shared-cta" href="/#services">Work with Jeff ↗</a></header>
+
+<main id="main">
+
+<!-- ================= HERO ================= -->
+<section class="course-hero on-dark">
+  <div class="eyebrow">Coaching for Coaches</div>
+  <h1>Learn to Coach<br>the What-Not-To-Do Way</h1>
+  <div class="sub">A 16-week training with Jeff Batton</div>
+  <div class="rule"></div>
+  <p class="tagline">&ldquo;You don&rsquo;t need a guru. You need a mirror.&rdquo;</p>
+  <p class="lede">This is not a certification mill. There is no formula here. There is pointing, and there is experience, and there is a room where you learn to see what you have been unable to see in yourself, so you can point it out for someone else.</p>
+  <a class="button" href="https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ3HWQikld3OT9TPekyM4pZUi97gDQHA15-ra75sdPquwJZ_6rDyUQJGzQP1m5MXlOwIlfGvwScE">Book a Session to Apply</a>
+  <div class="signature">Jeff Batton, the life coach of what not to do.</div>
+</section>
+
+<!-- ================= WHAT THIS IS ================= -->
+<section class="course-section">
+  <div class="wrap">
+    <div class="eyebrow">The Training</div>
+    <h2>What This Is</h2>
+    <div class="section-rule"></div>
+    <div class="narrow">
+      <p>A 16-week training intensive for people who are called to coach.</p>
+      <p>You will not learn techniques to memorize. You will learn how Jeff looks at a person, a story, and a life, and you will practice until that way of seeing starts becoming your own.</p>
+    </div>
+    <div class="course-thesis">
+      &ldquo;You&rsquo;re not a victim of your circumstances. You&rsquo;re a victim of your perceptions.&rdquo;
+      <span class="attr">The one sentence everything hangs on</span>
+    </div>
+    <div class="narrow">
+      <p>The whole training is learning to change the perception. Yours first. Then the people you will coach.</p>
+      <p>It is, in Jeff&rsquo;s words, &ldquo;more of an intern, discipleship program. Of coaching you to coach other people.&rdquo;</p>
+      <p>The method has a name: <strong>coaching the what-not-to-do way</strong>. You do not learn a formula for doing it right. You learn from the mistake, the pattern underneath it, and the root, the way Jeff learned it himself: 30 years of watching people do it the wrong way, starting with his own life.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= WHO IT IS FOR ================= -->
+<section class="course-section alt">
+  <div class="wrap">
+    <div class="eyebrow">The Room</div>
+    <h2>Who It Is For</h2>
+    <div class="section-rule"></div>
+    <ul class="course-list">
+      <li>People who have been coached, and know this work changes lives because it changed theirs</li>
+      <li>People already coaching, formally or not, who want to go deeper than technique</li>
+      <li>People who keep finding themselves as the one others come to, and are ready to do it on purpose</li>
+    </ul>
+    <p class="center narrow"><strong>Ten to twelve seats, maximum.</strong> Small on purpose. The relationship is the instrument, and a room this size is how the instrument gets built.</p>
+  </div>
+</section>
+
+<!-- ================= HOW IT WORKS ================= -->
+<section class="course-section">
+  <div class="wrap">
+    <div class="eyebrow">The Structure</div>
+    <h2>How It Works</h2>
+    <div class="section-rule"></div>
+    <p class="center narrow" style="margin-bottom:28px;">Every week, for 16 weeks, two sessions anchor the training:</p>
+
+    <div class="course-cards">
+      <div class="course-card">
+        <h3>The Group Session</h3>
+        <p>One coaches-only group session with Jeff and the cohort, about 3 hours. Live coaching in the room, Jeff coaching, you watching, then debriefing what you saw and what you missed. &ldquo;I&rsquo;m coaching, you&rsquo;re watching. You could watch what happens. You could hear what people are saying.&rdquo;</p>
+      </div>
+      <div class="course-card">
+        <h3>The Private Session</h3>
+        <p>One private one-on-one with Jeff, just you, every week. You get coached on the exact thing you are learning to point at in others.</p>
+      </div>
+    </div>
+
+    <p class="center narrow" style="margin-bottom:8px;">Then the room opens up, in stages:</p>
+
+    <div class="course-stages">
+      <div class="course-stage">
+        <div class="when">From week 4</div>
+        <div>
+          <h3>Sit In on the Real Work</h3>
+          <p>When you are ready, you sit in on a live group session with Jeff&rsquo;s own clients and watch the work done on people who are not training to coach.</p>
+        </div>
+      </div>
+      <div class="course-stage">
+        <div class="when">Around week 8</div>
+        <div>
+          <h3>Value, Pricing, and Your Business</h3>
+          <p>Before your first client ever sits down, you learn to call yourself a coach without apologizing, set your price, and set up your practice.</p>
+        </div>
+      </div>
+      <div class="course-stage">
+        <div class="when">From month 3</div>
+        <div>
+          <h3>Your Own Clients, Jeff in the Second Chair</h3>
+          <p>You start your own coaching business and bring in your own clients, people who have agreed to two coaches in the room. You coach them. Jeff is the second chair, there to catch what you miss, until you do not need the second chair.</p>
+        </div>
+      </div>
+      <div class="course-stage">
+        <div class="when">The final weeks</div>
+        <div>
+          <h3>You Run the Room</h3>
+          <p>You leave with a business already running, real clients already coached, and weeks of supervised reps behind you.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="course-callout on-dark">
+      <h3>The Pipeline: How This Program Renews Itself</h3>
+      <p><strong>Every new class starts with Jeff and a soon-to-be graduate in the room.</strong> The class ahead of you helps coach you at the start. When you are the soon-to-be graduate, you will do the same for the class behind you. That is not a bonus. That is the design.</p>
+      <p><strong>And you do not have to know Jeff to start.</strong> In the last 4 weeks of every class (weeks 13 to 16), the soon-to-be graduates begin one-on-one sessions with new candidates. If this work is new to you, that is your door: four weeks of one-on-ones with a graduating coach, inside the program, before your class ever starts. You arrive at week 1 already knowing the room, and already speaking the language.</p>
+      <p>You leave with something no certificate mill can sell: <strong>Jeff has watched you coach, for months, and can recommend you because he has worked with you.</strong> Graduates carry his personal recommendation because he worked with them and watched them.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= WHAT YOU WILL LEARN ================= -->
+<section class="course-section alt">
+  <div class="wrap">
+    <div class="eyebrow">The Curriculum</div>
+    <h2>What You Will Learn</h2>
+    <div class="section-rule"></div>
+    <div class="course-learn">
+      <div class="course-learn-item">
+        <h3>Pointing, Not Fixing</h3>
+        <p class="q">&ldquo;There is no formula. There&rsquo;s pointing. And there&rsquo;s experience. I can point because I have the scar. But I can&rsquo;t see it for you.&rdquo;</p>
+      </div>
+      <div class="course-learn-item">
+        <h3>Listening</h3>
+        <p>To what a person says, and to what they are not saying. <span class="q">&ldquo;Sometimes the less a coach does, the better the outcome.&rdquo;</span></p>
+      </div>
+      <div class="course-learn-item">
+        <h3>The Story and the Mirror</h3>
+        <p>The belief system that keeps recreating a person&rsquo;s life, and how life reflects it back.</p>
+      </div>
+      <div class="course-learn-item">
+        <h3>Need Is the Indicator</h3>
+        <p>Where a client needs someone to change, that need marks the exact spot of their unfreedom.</p>
+      </div>
+      <div class="course-learn-item">
+        <h3>Surrender and the River</h3>
+        <p>The way out is to stop trying to get out. Learning to pick your feet up, and teaching others to.</p>
+      </div>
+      <div class="course-learn-item">
+        <h3>Emotion, Breakthroughs, and Seeds</h3>
+        <p>How change actually accumulates: repetition, tended over time, until fruit shows.</p>
+      </div>
+      <div class="course-learn-item">
+        <h3>Value, Identity, and Your Own Business</h3>
+        <p>Taught before your first client ever sits down: calling yourself a coach without apologizing, setting your price, setting up your practice. <span class="q">&ldquo;If you value you, other people will value you.&rdquo;</span></p>
+      </div>
+    </div>
+    <div class="course-thesis">
+      &ldquo;I&rsquo;m just teaching people how to love themselves unconditionally. And by that, they can do it to other people.&rdquo;
+      <span class="attr">The destination underneath all of it</span>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FAQ ================= -->
+<section class="course-section">
+  <div class="wrap">
+    <div class="eyebrow">A Fair Question</div>
+    <h2>Before You Ask</h2>
+    <div class="section-rule"></div>
+    <div class="course-faq">
+      <h3>Is this therapy?</h3>
+      <p>No. I&rsquo;m a coach. Therapy digs into where the pattern came from. Coaching runs the mindset plays until we change the pattern and it becomes second nature. That&rsquo;s the difference.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= INVESTMENT ================= -->
+<section class="course-price on-dark">
+  <div class="eyebrow">The Investment</div>
+  <h2>Sixteen Weeks Inside the Room</h2>
+  <div class="section-rule"></div>
+  <div class="price">$250 a week
+    <small>16 weeks &middot; $4,000 for the full program</small>
+  </div>
+  <p>What you are paying for is not information. It is 16 weeks inside the room: a weekly coaches-only group, a weekly private session with Jeff, sit-ins on his live work, and months of coaching your own clients with Jeff in the second chair.</p>
+  <p class="q">&ldquo;You&rsquo;re not investing in a program. You&rsquo;re investing in you.&rdquo;</p>
+</section>
+
+<!-- ================= APPLY ================= -->
+<section class="course-apply">
+  <div class="wrap">
+    <div class="eyebrow">How to Apply</div>
+    <h2>Seats Are Filled by Conversation</h2>
+    <div class="section-rule"></div>
+    <p>This cohort is small and the seats are filled by conversation, not by a checkout button.</p>
+    <p>Book a session at <a href="https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ3HWQikld3OT9TPekyM4pZUi97gDQHA15-ra75sdPquwJZ_6rDyUQJGzQP1m5MXlOwIlfGvwScE">jeffbatton.com</a> and tell Jeff you are interested in the training. If it is a fit, you will talk about the next cohort&rsquo;s start date together.</p>
+    <p style="margin-top:30px;"><a class="button" href="https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ3HWQikld3OT9TPekyM4pZUi97gDQHA15-ra75sdPquwJZ_6rDyUQJGzQP1m5MXlOwIlfGvwScE">Book a Session</a></p>
+  </div>
+</section>
+
+</main>
+<footer class="shared-footer"><a class="shared-brand" href="/">Jeff Batton, <span class="brand-role">the Life Coach of what not to do</span><span>LIFE COACHING · SPEAKING</span></a><nav aria-label="Footer navigation"><a href="/weekend">The weekend</a><a href="/syllabus">The syllabus</a><a href="/contact">Get in touch</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a></nav><small>© Jeff Batton Life Coaching LLC</small></footer>
+
+</body>
+</html>
