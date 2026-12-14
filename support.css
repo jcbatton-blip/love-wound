@@ -11,3 +11,12 @@
 @media(max-width:700px){.contact-grid{grid-template-columns:1fr;gap:30px}.contact-main{padding-top:36px}.shared-header{padding:16px 22px!important}.shared-header nav a{font-size:11px}.shared-footer{padding:32px 22px!important}.shared-footer nav{gap:14px}.hero-note .button{width:100%}.included{padding:20px}.day{padding:28px 0}.stay-photos img{height:280px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}*,*::before,*::after{transition:none!important;animation:none!important}}
 body{margin:0}*{box-sizing:border-box}.inquiry-form textarea{max-width:100%}
+
+/* Phone menu: one tidy row that swipes sideways instead of wrapping (2026-12-14) */
+@media(max-width:700px){
+header nav,.shared-header nav{flex-wrap:nowrap!important;justify-content:flex-start!important;gap:22px!important;overflow-x:auto;overflow-y:hidden;-webkit-overflow-scrolling:touch;scrollbar-width:none;-webkit-mask-image:linear-gradient(to right,#000 85%,transparent);mask-image:linear-gradient(to right,#000 85%,transparent);padding-right:24px}
+header nav::-webkit-scrollbar,.shared-header nav::-webkit-scrollbar{display:none}
+header nav a,.shared-header nav a{flex:0 0 auto;white-space:nowrap}
+header nav .nav-office{display:none}
+.brand,.shared-brand{white-space:normal!important}
+}
